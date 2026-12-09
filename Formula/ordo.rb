@@ -1,28 +1,28 @@
 class Ordo < Formula
   desc "Terminal-first, single-user project planning tool"
   homepage "https://github.com/ilyasturki/ordo"
-  version "0.16.1"
+  version "0.16.2"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/ilyasturki/ordo/releases/download/v#{version}/ordo-darwin-arm64"
-      sha256 "67c5b11d1bbce197c5e95e55cc5dae735bc5b870c67d939a8adff5062731b14a"
+      sha256 "3265cee8fb3885290298b1c6084bb7b3f7a719892006fc98ad1b160dcde87397"
     end
     on_intel do
       url "https://github.com/ilyasturki/ordo/releases/download/v#{version}/ordo-darwin-x64"
-      sha256 "32bbd0b86066b33e567be571afa7f4f6f70e8f5aecda4232112134cbe31a0e9b"
+      sha256 "14714ac86a9c641f5072ec7114ee1b4d8323a2e90593721fdfd57cb3dc705091"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/ilyasturki/ordo/releases/download/v#{version}/ordo-linux-arm64"
-      sha256 "4e75680d0906e3a458cfb869e8f40fb5e22b56e80df27979b31d69206e81733b"
+      sha256 "0241a27edd2fa0175fde4e4d4a61e1acddeb650a35bd032bdb04552e209cbad9"
     end
     on_intel do
       url "https://github.com/ilyasturki/ordo/releases/download/v#{version}/ordo-linux-x64"
-      sha256 "428b056a3230f35a69048859dd45130e24343d7a59676ced4b3072837fd768af"
+      sha256 "2fd413ecf3cb754dbc1e3e48bde0c66e4a884ecb860d79ea6f969abc3446ed23"
     end
   end
 
